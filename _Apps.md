@@ -1,0 +1,10 @@
+Leagues
+Matches
+News
+Pages
+SingleTournaments
+Staff
+Store
+Support
+Teams
+Wagaers
